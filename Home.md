@@ -1,7 +1,5 @@
 # Doxygen Plugin
 
-Download and Versions information: http://update.sonarsource.org/plugins/doxygen-confluence.html
-
 ## Description / Features
 This plugin generates the documentation of the application using Doxygen and Graphviz. To generate graphs, Graphviz must be installed.
 This generated documentation can be browse through the Documentation item on the left menu or from the Documentation tab at file level.
